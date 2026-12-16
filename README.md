@@ -365,6 +365,17 @@ Monitoraggio dell'uso dello stack del task principale (~4 KB). Allarme seriale s
 
 ---
 
+## Progetti collegati
+
+| Repo | Cosa c'entra |
+|---|---|
+| [`domotica-casa`](https://github.com/PaoloPrandoniTechnology/domotica-casa) (privata) | la domotica di casa: tre schede con questo firmware (sala, camera, bagno) mandano i dati a Home Assistant via MQTT, con storico in InfluxDB e Grafana |
+| [`stazione-meteo-esp8266`](https://github.com/PaoloPrandoniTechnology/stazione-meteo-esp8266) | firmware gemello per la stazione meteo esterna |
+
+Se cambi i nomi delle entità o i topic MQTT, aggiorna anche plance, automazioni e cruscotti in `domotica-casa`.
+
+---
+
 ## Crediti
 
 - **Autore**: Paolo Prandoni ([@PaoloPrandoniTechnology](https://github.com/PaoloPrandoniTechnology))
